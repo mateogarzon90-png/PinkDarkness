@@ -9,6 +9,7 @@ import { I18nRouterProvider } from "./context/I18nRouterContext.jsx";
 
 import Home from "./pages/Home.jsx";
 import About from "./pages/About.jsx";
+import Articles from "./pages/Articles.jsx";
 
 const router = createBrowserRouter([
   {
@@ -23,6 +24,7 @@ const router = createBrowserRouter([
     children: [
       { index: true, element: <Home /> },
       { path: "about", element: <About /> },
+      { path: "articles", element: <Articles /> },
     ],
   },
 ]);

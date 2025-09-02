@@ -13,6 +13,7 @@ export default function LanguageSwitcher() {
             {code === "es" ? "Español"
               : code === "en" ? "English"
               : code === "fr" ? "Français"
+              : code === "it" ? "Italiano"
               : "Deutsch"}
           </option>
         ))}

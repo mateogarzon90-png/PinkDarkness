@@ -1,6 +1,7 @@
 import React from "react";
 import { useI18n } from "../context/I18nRouterContext.jsx";
 
+
 export default function Home() {
   const { t } = useI18n();
   return (

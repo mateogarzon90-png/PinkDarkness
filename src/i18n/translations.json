@@ -1,38 +1,58 @@
 {
   "es": {
-    "nav": { "home": "Inicio", "about": "Acerca" },
-    "greeting": "Hola 👋",
+    "nav": { "home": "Inicio", "about": "Acerca", "articles": "Articulos" },
+    "greeting": "Hola 👋 esta es mi pagina web",
     "language": "Idioma",
     "themeLight": "Cambiar a Claro",
     "themeDark": "Cambiar a Oscuro",
     "home": { "title": "Página de inicio", "content": "Esta es la versión en español." },
-    "about": { "title": "Acerca de", "content": "Información de la app (ES)." }
+    "about": { "title": "Acerca de", "content": "Información de la app (ES)." },
+    "articles": { "title": "Artículos", "content": "Lista de artículos en español. ", "additional": "Contenido adicional en español." },
+    "footer": { "content": "Hecho con amor desde BCN © 2025" }
   },
   "en": {
-    "nav": { "home": "Home", "about": "About" },
-    "greeting": "Hello 👋",
+    "nav": { "home": "Home", "about": "About", "articles":"Articles" },
+    "greeting": "Hello 👋 this is my web page",
     "language": "Language",
     "themeLight": "Switch to Light",
     "themeDark": "Switch to Dark",
     "home": { "title": "Home Page", "content": "This is the English version." },
-    "about": { "title": "About", "content": "App information (EN)." }
+    "about": { "title": "About", "content": "App information (EN)." },
+    "articles": { "title": "Articles", "content": "List of articles in English.", "additional": "Additional content in English." },
+    "footer": { "content": "Made with love from BCN © 2025" }
+
   },
   "fr": {
-    "nav": { "home": "Accueil", "about": "À propos" },
-    "greeting": "Bonjour 👋",
+    "nav": { "home": "Accueil", "about": "À propos", "articles":"Articles"},
+    "greeting": "Bonjour 👋 cette est ma page web",
     "language": "Langue",
     "themeLight": "Passer en clair",
     "themeDark": "Passer en sombre",
     "home": { "title": "Page d’accueil", "content": "Ceci est la version française." },
-    "about": { "title": "À propos", "content": "Infos de l’app (FR)." }
+    "about": { "title": "À propos", "content": "Infos de l’app (FR)." },
+    "articles": { "title": "Articles", "content": "Liste des articles en français.", "additional": "Contenu additionnel en français." },
+    "footer": { "content": "Fait avec amour depuis BCN © 2025" }
   },
   "de": {
-    "nav": { "home": "Start", "about": "Über" },
-    "greeting": "Hallo 👋",
+    "nav": { "home": "Start", "about": "Über", "articles": "Artikel" },
+    "greeting": "Hallo 👋 diese ist meine Webseite",
     "language": "Sprache",
     "themeLight": "Wechsel zu Hell",
     "themeDark": "Wechsel zu Dunkel",
     "home": { "title": "Startseite", "content": "Das ist die deutsche Version." },
-    "about": { "title": "Über", "content": "App-Informationen (DE)." }
+    "about": { "title": "Über", "content": "App-Informationen (DE)." },
+    "articles": { "title": "Artikel", "content": "Liste der Artikel auf Deutsch.", "additional": "Zusätzlicher Inhalt auf Deutsch." },
+    "footer": { "content": "Mit Liebe gemacht aus BCN © 2025" }
+  },
+    "it": {
+    "nav": { "home": "Home", "about": "Informazioni", "articles": "Articoli" },
+    "greeting": "Ciao 👋 questa è la mia pagina web",
+    "language": "Lingua",
+    "themeLight": "Passa a Chiaro",
+    "themeDark": "Passa a Scuro",
+    "home": { "title": "Pagina iniziale", "content": "Questa è la versione italiana." },
+    "about": { "title": "Informazioni", "content": "Informazioni sull'app (IT)." },
+    "articles": { "title": "Articoli", "content": "Elenco degli articoli in italiano.", "additional": "Contenuto aggiuntivo in italiano." },
+    "footer": { "content": "Fatto con amore da BCN © 2025" }
   }
 }
